@@ -1,0 +1,49 @@
+@font-face{font-family:Plex;src:url(fonts/mono.woff2)}
+*{box-sizing:border-box}
+:root{--paper:#fffefa;--w:min(75vw,1260px);--gap:clamp(12px,1.24vw,22px);scroll-behavior:smooth}
+body{margin:0;color:#11100e;background:var(--paper);font:13px Plex,monospace}
+a,button{font:inherit;text-decoration:none;color:inherit;border:0;background:none;padding:0;cursor:pointer}
+header{background:#f4f4f4;position:sticky;top:0;z-index:5}
+nav,main{width:var(--w);margin:auto}
+nav{display:flex;align-items:end;height:66px;text-transform:uppercase}
+main{background:linear-gradient(90deg,#5144320b 1px,transparent 1px) 0 0/25% 100%;box-shadow:1px 0 #5144320b;scroll-margin:70px}
+section{display:flex;align-items:center;gap:2.6%;padding:14% 0 4.5%;position:relative}
+section:after{content:'';position:absolute;bottom:7%;width:100%;height:1px;background:#5443260a;box-shadow:0 -21px #5443260a;pointer-events:none}
+h1,h2{font-weight:400;margin:0;text-transform:uppercase;line-height:.98;letter-spacing:-.065em}
+h1{font-size:min(5.85vw,98px);position:relative}
+h1 svg{position:absolute;left:0;top:84%;width:100%;height:20%}
+#sound{width:4.3%;min-width:36px;transition:.2s;display:flex}
+#sound svg{width:100%}
+#sound:hover{transform:rotate(-13deg) scale(1.12)}
+#sound[aria-pressed=true] .slash{display:none}
+
+section p{width:41%;margin:0 0 .45% auto;align-self:end;font-size:clamp(12px,.96vw,16px);letter-spacing:.045em;line-height:1.12}
+mark{color:inherit;background:linear-gradient(transparent 45%,#fff3a7 45% 93%,transparent 93%)}
+
+
+
+
+
+aside{position:fixed;bottom:11vh;right:5.5%;writing-mode:vertical-rl;transform:rotate(180deg);font-size:11px;letter-spacing:1px}
+footer{display:grid;gap:12px;padding:10% 0 4%;justify-items:start;font-size:clamp(18px,2.2vw,32px)}
+h2{font-size:clamp(44px,6vw,96px);margin-bottom:18px}
+footer a:hover{background:#fff3a7}
+footer small{font-size:12px;margin-top:6vh;text-transform:uppercase}
+
+
+
+
+
+
+
+@media(max-width:980px){
+:root{--w:92vw}aside{display:none}h1{font-size:7vw}section{padding-top:10%}}
+@media(max-width:720px){
+:root{--gap:11px}nav{height:44px;font-size:clamp(9px,2.4vw,12px)}
+.scribble,section:after{display:none}main{background:none;box-shadow:none}
+section{flex-wrap:wrap;gap:15px 6%;padding:9vw 0 8vw}
+h1{font-size:13vw}section p{width:100%;line-height:1.28}
+}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}
+
+
